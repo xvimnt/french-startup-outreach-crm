@@ -1,0 +1,42 @@
+{
+  "name": "Javier Monterroso",
+  "headline": "Sr. Full Stack + UI/UX + ML + AI",
+  "location": "Paris, France",
+  "availability": "April 2027 (with Master's alternance option after)",
+  "languages": ["Spanish (Native)", "English (Fluent - C1)", "French (C1)"],
+  "contact": {
+    "email": "jvmonteros98@gmail.com",
+    "linkedin": "https://linkedin.com/in/xvimnt",
+    "github": "https://github.com/xvimnt",
+    "portfolio": "https://xvimnt.ai.studio"
+  },
+  "education": "Final-year Bachelor in Artificial Intelligence (Bac+3), ECE Paris (OMNES Education)",
+  "experience_years": 6,
+  "core_stack": {
+    "ai_llm": ["OpenAI API", "LangChain", "Conversational agents", "Structured JSON inference pipelines", "TensorFlow", "Machine Learning"],
+    "backend": ["Python", "FastAPI", "Django", "NestJS", "Node.js", "PostgreSQL"],
+    "frontend_uiux": ["Next.js", "React", "TypeScript", "Tailwind CSS", "UI/UX wireframes & prototypes"]
+  },
+  "key_metrics": [
+    {
+      "tag": "ai_pipeline",
+      "company": "Ufinet",
+      "summary": "Built a conversational AI assistant (+20% platform efficiency) and a JSON-configurable inference pipeline (-40% response time) running thousands of times a day."
+    },
+    {
+      "tag": "backend_perf",
+      "company": "Affiliated Monitoring",
+      "summary": "Migrated legacy backend services to FastAPI (-30% response times) and uncovered thousands of misconfigured hardware panels via data exploration."
+    },
+    {
+      "tag": "llm_agents",
+      "company": "Pavus AI",
+      "summary": "Integrated OpenAI API + web search with structured JSON outputs and a LangChain chat agent for non-technical users."
+    },
+    {
+      "tag": "ui_ux_ai",
+      "company": "Mango Chango",
+      "summary": "Built AI-generated dynamic SVG airport floor plans and led the UI/UX redesign of a paediatric medication-administration app."
+    }
+  ]
+}
